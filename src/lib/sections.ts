@@ -3,9 +3,11 @@ import type { StarlightUserConfig } from "@astrojs/starlight/types";
 import * as m from "../paraglide/messages.js";
 
 type Sidebar = NonNullable<StarlightUserConfig["sidebar"]>;
-type Group = Sidebar[number];
+type Item = Exclude<Sidebar[number], string>;
 
-const group = (label: string, directory: string, collapsed = true): Group => ({
+const page = (label: string, link: string): Item => ({ label, link });
+
+const group = (label: string, directory: string, collapsed = true): Item => ({
   label,
   collapsed,
   items: [{ autogenerate: { directory } }],
@@ -13,7 +15,7 @@ const group = (label: string, directory: string, collapsed = true): Group => ({
 
 /** The sidebar, in reading order. */
 export const sections: Sidebar = [
-  { label: m.nav_start(), link: "/" },
+  page(m.nav_start(), "/"),
   group(m.nav_community(), "community", false),
   group(m.nav_repos(), "repos"),
   group(m.nav_architecture(), "architecture"),
