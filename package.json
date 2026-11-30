@@ -35,22 +35,22 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@astrojs/markdown-satteri": "^0.4.7",
-    "@astrojs/starlight": "^0.42.9",
-    "@axe-core/playwright": "^4.14.0",
+    "@astrojs/markdown-satteri": "^0.4.10",
+    "@astrojs/starlight": "^0.43.2",
+    "@axe-core/playwright": "^4.14.1",
     "@eslint/js": "^10.0.1",
     "@inlang/paraglide-js": "^3.2.0",
-    "@inlang/plugin-message-format": "^4.6.0",
-    "@playwright/test": "^1.65.0",
-    "astro": "^7.4.7",
-    "eslint": "^10.14.0",
-    "eslint-plugin-astro": "^3.2.1",
+    "@inlang/plugin-message-format": "^4.6.2",
+    "@playwright/test": "^1.65.1",
+    "astro": "^7.4.13",
+    "eslint": "^10.16.0",
+    "eslint-plugin-astro": "^3.2.2",
     "globals": "^17.14.0",
     "prettier": "^3.10.1",
     "prettier-plugin-astro": "^1.1.2",
-    "starlight-links-validator": "^0.27.0",
+    "starlight-links-validator": "^0.27.1",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.72.2"
+    "typescript-eslint": "^8.74.0"
   },
   "overrides": {
     "postcss-nested": {
